@@ -84,7 +84,7 @@ S = {
 104:'Segurança',
 105:'Mudanças e contato',
 106:'O responsável pelo tratamento dos seus dados pessoais é a',
-107:'(KRS 0001275324 · NIP 8982339482 · REGON 54603382100000), com sede em Breslávia (Wrocław), Polônia. Contato: mesh.consultingpl@gmail.com · +48 797 325 805.',
+107:'(KRS 0001275324 · NIP 8982339482 · REGON 54603382100000), com sede em Breslávia (Wrocław), Polônia. Contato: info@meshconsulting.pl · +48 797 325 805.',
 108:'E-mail:',
 109:'Telefone / WhatsApp candidatos: +48 797 325 805',
 110:'Você pode entrar em contato conosco a qualquer momento sobre tudo o que se refere aos seus dados pessoais; não é obrigatório um encarregado de proteção de dados, portanto o contato é direto com o responsável.',

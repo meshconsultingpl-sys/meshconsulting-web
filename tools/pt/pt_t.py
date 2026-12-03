@@ -94,12 +94,12 @@ EMP_OVERRIDE = {
 }
 LEGAL_PT = '''<h3 id="legalT">Termos e Condições e Política de Tratamento de Dados Pessoais</h3>
 <p style="color:var(--dim)">Em conformidade com o Regulamento (UE) 2016/679 (RGPD / RODO).</p>
-<h4>1. Responsável pelo tratamento</h4><p>Mesh Consulting, com sede em Breslávia (Wrocław), Polônia. Contato: mesh.consultingpl@gmail.com · +48 797 325 805.</p>
+<h4>1. Responsável pelo tratamento</h4><p>Mesh Consulting, com sede em Breslávia (Wrocław), Polônia. Contato: info@meshconsulting.pl · +48 797 325 805.</p>
 <h4>2. Dados que tratamos</h4><p>Nome, país de origem ou nacionalidade, número de telefone / WhatsApp, e-mail, vaga escolhida, área de interesse, localização atual e as informações sobre experiência que você decidir compartilhar.</p>
 <h4>3. Finalidade</h4><p>Gerenciar sua consulta, entrar em contato sobre vagas de emprego na Polônia e, com o seu consentimento, compartilhar seus dados com os empregadores (ou seus intermediários) da vaga que interessa a você.</p>
 <h4>4. Base legal</h4><p>O seu consentimento (art. 6.1.a RODO) e a adoção de medidas pré-contratuais a seu pedido (art. 6.1.b RODO).</p>
 <h4>5. Destinatários</h4><p>Empregadores e agências de trabalho na Polônia vinculados à vaga e provedores tecnológicos necessários (por exemplo, WhatsApp Business). Não vendemos seus dados.</p>
 <h4>6. Conservação</h4><p>Até terminarmos de gerenciar a sua consulta e, no máximo, 12 meses depois, a menos que você retire antes o seu consentimento.</p>
-<h4>7. Seus direitos</h4><p>Acesso, retificação, exclusão, limitação, portabilidade, oposição e retirada do consentimento a qualquer momento, escrevendo para mesh.consultingpl@gmail.com. Você também pode apresentar reclamação à autoridade polonesa de proteção de dados (Prezes UODO).</p>
+<h4>7. Seus direitos</h4><p>Acesso, retificação, exclusão, limitação, portabilidade, oposição e retirada do consentimento a qualquer momento, escrevendo para info@meshconsulting.pl. Você também pode apresentar reclamação à autoridade polonesa de proteção de dados (Prezes UODO).</p>
 <h4>8. Condições do serviço</h4><p>As informações das vagas vêm dos empregadores e podem mudar. As condições finais são confirmadas por escrito antes da sua viagem ou da sua entrada no trabalho.</p>'''
 COUNTRIES_PT = ['Colômbia','Venezuela','Peru','Equador','Bolívia','Guatemala','Honduras','El Salvador','Nicarágua','México','República Dominicana','Argentina','Chile','Paraguai','Brasil','Filipinas / Philippines','Índia','Nepal','Indonésia','Vietnã','Bangladesh','Sri Lanka','Uzbequistão / Uzbekistan','Nigéria','Gana','Quênia / Kenya','Camarões / Cameroon','Marrocos / Morocco','Egito / Egypt','Angola','Moçambique','Cabo Verde','Guiné-Bissau','São Tomé e Príncipe','Portugal']
